@@ -1,3 +1,3 @@
 project: oss-hw2-1421
 owner: kimsiwoo
-status: main-kimsiwoo
+status: merged-1421 by kimsiwoo
